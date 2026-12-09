@@ -8,17 +8,13 @@ by solomonameh on Kaggle. The raw CSVs are included in `data/`.
 
 ## Team and models
 
-| Member          | Model                        | File                               |
-| --------------- | ---------------------------- | ---------------------------------- |
-| Caelen Olearnek | Shared preprocessing         | `preprocessing.ipynb`              |
-| _(name)_        | K-Nearest-Neighbors (KNN)    | `models/knn.ipynb`                 |
-<<<<<<< HEAD
+| Member            | Model                        | File                               |
+| ----------------- | ---------------------------- | ---------------------------------- |
+| Caelen Olearnek   | Shared preprocessing         | `preprocessing.ipynb`              |
+| _(name)_          | K-Nearest-Neighbors (KNN)    | `models/knn.ipynb`                 |
 | Arian Gholamipour | Logistic Regression          | `models/logistic_regression.ipynb` |
-=======
-| Arian Gholamipour       | Logistic Regression          | `models/logistic_regression.ipynb` |
->>>>>>> origin/main
-| Caelen Olearnek | Random Forest                | `models/random_forest.ipynb`       |
-| _(name)_        | Support Vector Machine (SVM) | `models/svm.ipynb`                 |
+| Caelen Olearnek   | Random Forest                | `models/random_forest.ipynb`       |
+| _(name)_          | Support Vector Machine (SVM) | `models/svm.ipynb`                 |
 
 ## Repository layout
 
