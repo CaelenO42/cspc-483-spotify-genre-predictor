@@ -11,7 +11,7 @@ by solomonameh on Kaggle. The raw CSVs are included in `data/`.
 | Member            | Model                        | File                               |
 | ----------------- | ---------------------------- | ---------------------------------- |
 | Caelen Olearnek   | Shared preprocessing         | `preprocessing.ipynb`              |
-| _(name)_          | K-Nearest-Neighbors (KNN)    | `models/knn.ipynb`                 |
+| Kayla Cruz        | K-Nearest-Neighbors (KNN)    | `models/knn.ipynb`                 |
 | Arian Gholamipour | Logistic Regression          | `models/logistic_regression.ipynb` |
 | Caelen Olearnek   | Random Forest                | `models/random_forest.ipynb`       |
 | _(name)_          | Support Vector Machine (SVM) | `models/svm.ipynb`                 |
